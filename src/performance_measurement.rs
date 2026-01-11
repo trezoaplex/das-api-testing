@@ -42,7 +42,7 @@ pub struct Stats {
     error_codes: HashMap<u16, u64>,
 }
 
-impl Stats {
+itpl Stats {
     pub fn new() -> Self {
         Self {
             successful_requests: 0,
@@ -73,7 +73,7 @@ impl Stats {
     }
 }
 
-impl fmt::Display for Stats {
+itpl fmt::Display for Stats {
     fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
         let requests_in_general = self.successful_requests + self.failed_requests;
 
@@ -126,7 +126,7 @@ pub struct Worker {
     stat: Arc<Mutex<Stats>>,
 }
 
-impl Worker {
+itpl Worker {
     pub fn new(
         id: u32,
         commands_channel: Receiver<Commands>,

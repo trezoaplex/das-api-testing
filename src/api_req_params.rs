@@ -8,7 +8,7 @@ pub struct AssetSorting {
     pub sort_direction: Option<AssetSortDirection>,
 }
 
-impl Default for AssetSorting {
+itpl Default for AssetSorting {
     fn default() -> AssetSorting {
         AssetSorting {
             sort_by: AssetSortBy::Created,

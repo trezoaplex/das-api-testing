@@ -9,7 +9,7 @@ pub struct Body {
     pub params: Value,
 }
 
-impl Body {
+itpl Body {
     pub fn new(method: &str, params: Value) -> Self {
         Self {
             jsonrpc: "2.0".to_owned(),

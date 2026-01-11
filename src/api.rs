@@ -6,7 +6,7 @@ pub struct IntegrityVerificationApi {
     client: Client,
 }
 
-impl IntegrityVerificationApi {
+itpl IntegrityVerificationApi {
     pub fn new() -> Self {
         Self {
             client: Client::new(),

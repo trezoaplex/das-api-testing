@@ -14,9 +14,9 @@ use anchor_lang::AnchorDeserialize;
 use assert_json_diff::{assert_json_matches_no_panic, CompareMode, Config};
 use regex::Regex;
 use serde_json::{json, Value};
-use solana_client::nonblocking::rpc_client::RpcClient;
-use solana_program::pubkey::Pubkey;
-use solana_sdk::commitment_config::{CommitmentConfig, CommitmentLevel};
+use trezoa_client::nonblocking::rpc_client::RpcClient;
+use trezoa_program::pubkey::Pubkey;
+use trezoa_sdk::commitment_config::{CommitmentConfig, CommitmentLevel};
 use spl_account_compression::canopy::fill_in_proof_from_canopy;
 use spl_account_compression::state::{
     merkle_tree_get_size, ConcurrentMerkleTreeHeader, CONCURRENT_MERKLE_TREE_HEADER_SIZE_V1,
@@ -50,7 +50,7 @@ struct TestingResult {
 }
 
 struct TestingResults(Mutex<HashMap<String, TestingResult>>);
-impl TestingResults {
+itpl TestingResults {
     fn new() -> Self {
         TestingResults(Mutex::new(HashMap::new()))
     }
@@ -96,7 +96,7 @@ where
     log_differences: bool,
 }
 
-impl<T> DiffChecker<T>
+itpl<T> DiffChecker<T>
 where
     T: IntegrityVerificationKeysFetcher + Send + Sync,
 {
@@ -138,7 +138,7 @@ where
     }
 }
 
-impl<T> DiffChecker<T>
+itpl<T> DiffChecker<T>
 where
     T: IntegrityVerificationKeysFetcher + Send + Sync,
 {

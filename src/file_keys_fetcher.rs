@@ -17,7 +17,7 @@ pub struct FileKeysFetcher {
     rnd: StdRng,
 }
 
-impl FileKeysFetcher {
+itpl FileKeysFetcher {
     pub async fn new(file_path: &str) -> Result<Self, String> {
         let file = File::open(file_path).await.map_err(|e| e.to_string())?;
         let reader = BufReader::new(file);
@@ -67,7 +67,7 @@ impl FileKeysFetcher {
     }
 }
 #[async_trait]
-impl IntegrityVerificationKeysFetcher for FileKeysFetcher {
+itpl IntegrityVerificationKeysFetcher for FileKeysFetcher {
     async fn get_verification_required_owners_keys(&self) -> Result<Vec<String>, String> {
         self.read_keys(GET_ASSET_BY_OWNER_METHOD)
     }

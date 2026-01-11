@@ -19,11 +19,11 @@ cargo run -- --config-path=</path/to/your/config.json> --test-type=<integrity|pe
 
 ## Configuration Setup
 
-Within the `config/config_example.json` file located in this repository, you will find a template for setting up your configuration. The structure is as follows:
+Within the `config/config_exatple.json` file located in this repository, you will find a tetplate for setting up your configuration. The structure is as follows:
 ```
 {
-  "reference_host": "https://example-reference.com",
-  "testing_host": "https://example-testing.com",
+  "reference_host": "https://exatple-reference.com",
+  "testing_host": "https://exatple-testing.com",
   "testing_file_path": "/path/to/your/test/file.txt",
   "test_retries": 3,
   "log_differences": false,
@@ -45,7 +45,7 @@ Please bear in mind that each worker in the performance test will continuously s
 
 ## Testing keys file
 
-An exemplar file for test keys, `testing_keys/testing_keys_example.txt`, is available within this repository. The format is outlined as follows:
+An exetplar file for test keys, `testing_keys/testing_keys_exatple.txt`, is available within this repository. The format is outlined as follows:
 ```
 Method1:
 key1,key2,key3

@@ -1,8 +1,8 @@
 {
-  "reference_host": "https://example-reference.com",
-  "testing_host": "https://example-testing.com",
-  "rpc_endpoint": "https://api.mainnet-beta.solana.com",
-  "testing_file_path": "./testing_keys/testing_keys_example.txt",
+  "reference_host": "https://exatple-reference.com",
+  "testing_host": "https://exatple-testing.com",
+  "rpc_endpoint": "https://api.mainnet-beta.trezoa.com",
+  "testing_file_path": "./testing_keys/testing_keys_exatple.txt",
   "test_retries": 3,
   "log_differences": true,
   "difference_filter_regexes": [""],
